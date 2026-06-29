@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Bionotes</string>
+
+    <string name="back">Atrás</string>
+    <string name="new_note">Nueva nota</string>
+    <string name="edit_note">Editar nota</string>
+    <string name="favorite_note">Añadir a favoritos</string>
+    <string name="unfavorite_note">Quitar de favoritos</string>
+    <string name="protect_note">Proteger nota</string>
+    <string name="disable_protection">Desactivar protección</string>
+    <string name="delete_note">Eliminar nota</string>
+    <string name="save_note">Guardar nota</string>
+    <string name="add_note">Añadir nota</string>
+
+    <string name="title">Título</string>
+    <string name="content">Contenido</string>
+    <string name="add_drawing">Añadir dibujo</string>
+    <string name="current_drawing">Dibujo actual</string>
+    <string name="draw_to_replace">Dibuja para reemplazar el dibujo actual.</string>
+    <string name="attach_image">Adjuntar imagen o foto</string>
+    <string name="choose_image">Elegir imagen</string>
+    <string name="attached_image">Imagen adjunta</string>
+    <string name="clear_drawing">Borrar dibujo</string>
+    <string name="drawing">Dibujo</string>
+
+    <string name="protected_note">Nota protegida</string>
+    <string name="has_image">Tiene imagen</string>
+    <string name="no_notes_yet">Aún no hay notas</string>
+    <string name="empty_state_hint">Pulsa + para crear tu primera nota</string>
+
+    <string name="biometric_verification_required">Se requiere verificación biométrica</string>
+    <string name="authenticate_protected_note">Autentícate para abrir esta nota protegida.</string>
+    <string name="retry">Reintentar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="unlock_note">Desbloquear nota</string>
+    <string name="verify_identity_protected">Verifica tu identidad para ver esta nota protegida</string>
+    <string name="confirm_identity_protection">Confirma tu identidad para cambiar la protección</string>
+    <string name="auth_failed_retry">La autenticación falló. Inténtalo de nuevo.</string>
+    <string name="biometric_unavailable">La autenticación biométrica no está disponible en este dispositivo.</string>
+</resources>
